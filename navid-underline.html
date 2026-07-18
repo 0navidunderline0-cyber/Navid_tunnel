@@ -1,0 +1,4512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Infinity Tunnel | Space Config Copier</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+
+html,body{
+
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#000;
+
+}
+
+
+/* =========================
+   SPACE BACKGROUND
+========================= */
+
+
+body{
+
+    position:relative;
+    color:white;
+
+}
+
+
+#space{
+
+    position:fixed;
+    inset:0;
+
+    overflow:hidden;
+
+    background:
+
+    radial-gradient(circle at 50% 120%,
+    #06235d 0%,
+    transparent 45%),
+
+    radial-gradient(circle at 10% 20%,
+    #34106b 0%,
+    transparent 35%),
+
+    radial-gradient(circle at 90% 15%,
+    #05264f 0%,
+    transparent 35%),
+
+    linear-gradient(
+    180deg,
+    #000108,
+    #000614,
+    #000
+    );
+
+    z-index:-10;
+
+}
+
+
+
+/* =========================
+   NEBULA LAYERS
+========================= */
+
+
+.nebula{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.35;
+
+}
+
+
+.nebula-1{
+
+    width:550px;
+
+    height:550px;
+
+    background:#2455ff;
+
+    top:-200px;
+
+    left:-150px;
+
+}
+
+
+.nebula-2{
+
+    width:700px;
+
+    height:700px;
+
+    background:#7b00ff;
+
+    right:-250px;
+
+    bottom:-200px;
+
+}
+
+
+
+/* =========================
+   CENTER AREA
+========================= */
+
+
+.center{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+/* =========================
+   COPY BUTTON
+========================= */
+
+
+.copyButton{
+
+    width:360px;
+
+    height:80px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    background:
+
+    rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    letter-spacing:1px;
+
+
+    box-shadow:
+
+    0 0 35px rgba(0,170,255,.3),
+
+    inset 0 0 20px rgba(255,255,255,.08);
+
+
+    transition:.4s;
+
+}
+
+
+.copyButton:hover{
+
+
+    transform:translateY(-6px);
+
+
+    box-shadow:
+
+    0 0 70px rgba(0,170,255,.55),
+
+    0 0 120px rgba(130,0,255,.25);
+
+
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+
+.footer{
+
+    position:absolute;
+
+    bottom:20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+
+    text-align:center;
+
+    font-size:15px;
+
+    color:#ddd;
+
+}
+
+
+.footer a{
+
+    text-decoration:none;
+
+    font-weight:700;
+
+}
+
+
+.dev{
+
+    background:
+
+    linear-gradient(
+    90deg,
+    #00bfff,
+    #4775ff,
+    #8b45ff,
+    #c13cff
+    );
+
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+
+.channel{
+
+    color:#2AABEE;
+
+}
+
+
+
+/* =========================
+   MOBILE
+========================= */
+
+
+@media(max-width:600px){
+
+    .copyButton{
+
+        width:85vw;
+
+        font-size:19px;
+
+    }
+
+
+    .footer{
+
+        font-size:12px;
+
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<div id="space">
+
+
+    <div class="nebula nebula-1"></div>
+
+    <div class="nebula nebula-2"></div>
+
+
+    <!-- ستاره‌ها در پارت‌های بعدی اینجا ساخته می‌شوند -->
+
+
+</div>
+
+
+
+<div class="center">
+
+
+    <button class="copyButton">
+
+        Click To Copy Configs
+
+    </button>
+
+
+</div>
+
+
+
+
+<div class="footer">
+
+
+    <div>
+
+        Developer :
+
+        <a 
+        class="dev"
+        href="https://t.me/navid_underline"
+        target="_blank">
+
+            @navid_underline
+
+        </a>
+
+
+    </div>
+
+
+
+    <div>
+
+        For channel :
+
+        <a 
+        class="channel"
+        href="https://t.me/infinity_tunnle"
+        target="_blank">
+
+            @ɪɴꜰɪɴɪᴛʏ_ᴛᴜɴɴᴇʟ
+
+        </a>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+
+/* =================================
+   CONFIG STORAGE
+
+   کانفیگ هارا اینجا بگذار
+
+================================= */
+
+
+const configs = `vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.18.37.237:8443?path=%2F&security=tls&encryption=none&insecure=1&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=1&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.21.47.19:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.16.72.50:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.151.158:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.35.37:8443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.17.124.1:2053?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp24.cc.cd&type=ws&allowInsecure=0&sni=vp24.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://ecad47b0-249e-4f6f-adff-e3c8f02b1897@185.231.101.88:443?security=reality&encryption=none&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=se.quattro-tech.ru&sid=43dcff53849b81e6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://e044297a-304f-40a9-a9fb-d17b744fa781@178.104.225.122:44444?security=reality&encryption=none&pbk=79ji8OAmCVQTKcJmvf-iqZypOSKwuTD_sbatB4RHXXM&host=play.google.coM.&headerType=none&fp=chrome&type=tcp&sni=yahoo.com.&sid=f37329647c9a1886#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://VPNCUSTOMIZE@188.114.97.6:443?mode=stream-one&path=%2Fconfig&security=tls&insecure=0&host=bvck-oizksj-swin-usje-c-o.offers.de5.net&type=xhttp&allowInsecure=0&sni=ww.offers.de5.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://a3114afe-ea45-4705-b3c5-4e7162fad687@rf1.o4ka-internet.com:443?security=reality&encryption=none&pbk=V2JprbR_aJkS7uX6anyU3nrswGxdvDQT2HpY4WnzuC8&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=rf1.o4ka-internet.com&sid=5629431325884ff0#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.16.72.2:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://31ad4c74-a799-44a6-a12f-d10a9bf71a35@91.107.182.113:35540?security=reality&encryption=none&pbk=jANeV_yrc4nWAoNnUd3cD1CtE40tak4AwryxNb8Zlyk&headerType=none&fp=chrome&spx=%2F0d604f74f392b10&type=tcp&flow=xtls-rprx-vision&sni=yellowpages.amazon.com&sid=6fb5b1550c26a6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://Default@node-8800206085-2d343e-production.up.railway.app:443?path=%2Fws%2FDefault&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=node-8800206085-2d343e-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=node-8800206085-2d343e-production.up.railway.app#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@cdn.9889888.xyz:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.146.229:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.16.72.41:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.26.4.60:443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@45.130.125.207:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://VPNCUSTOMIZE@45.130.125.2:443?mode=stream-one&path=%2Fconfig&security=tls&insecure=0&host=bvck-oizksj-swin-usje-c-o.offers.de5.net&type=xhttp&allowInsecure=0&sni=ww.offers.de5.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8f0560ec-ba22-4431-a6a7-318dc59d5233@144.31.0.100:443?security=reality&encryption=none&pbk=CxMPFpwhcR9Ocp-Xy_1J08mo-atdHKUf58WLOy_XlgM&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=vaultivo-hgooe.ru&sid=d9662905#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://dcba77d7-bb59-4802-b32c-37fd7011fca4@23.26.37.119:8443?security=reality&encryption=none&pbk=upDCW94g-pSYQrmXvOrTVYlwBUrSKhYFF9QwrqObdVo&headerType=none&fp=chrome&type=tcp&sni=google.com&sid=3ca620a7ed5f3196#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdwadgw.cvewfjg.shop:443?security=reality&encryption=none&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=7a76f3c4b9dd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://86208db7-8bbc-42c2-9eb2-ffe5675502c3@main.oneoker.com:443?security=reality&encryption=none&pbk=yiX2T6z3GavNIgnnxsoU57vgq2pdfngXAU83vhBDQlA&fp=firefox&type=grpc&serviceName=api.v1.StreamService&sni=main.oneoker.com&sid=a9b0c08836bad3c5#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://c73caea8-84e0-53fa-af3b-05e08266514d@69.46.46.22:443?path=%2Fws%2Fnebla&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=node-7946883854-80433a-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=node-7946883854-80433a-production.up.railway.app#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://dc8eccdb-ecfa-435f-9ac1-5dc4882e7b51@45.130.125.207:80?path=%2Fhttp&security=&encryption=none&host=de.vpnbase.net&type=ws#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.26.1.53:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp26.cc.cd&type=ws&allowInsecure=0&sni=vp26.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://16ad976d-b5df-4b4e-87b6-87cc64ac0a8b@31.76.39.116:443?security=reality&encryption=none&pbk=MKXQ6n6iRohWguhAZqABw5XBiymVYZdK7hX9zua0Ik4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ag-02.rita-cloud.com&sid=51ef5a427b3615ee#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.67.170.11:443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8ca5cbd3-ec16-4728-bedc-2bc0d82f0922@94.242.55.42:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=enterprisekitten.com&sid=6ba85179e30d4fc2#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@celestara.biz:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://0b7a91b4-3a46-4152-a09e-67cfba3b5a5a@support.netraidly.ru:40443?security=reality&encryption=none&pbk=3kFPRhnvODE81XecHw1X7eOwD9Fs1sr8_OCYM2ET7EQ&host=v2rayNplus--v2rayNplus--v2rayNplus&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=2fe7#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://6a467642-9488-405a-96d5-c43dff70d35b@digital.try-me.store:443?security=reality&encryption=none&pbk=08u-fNMdTjjUwYv4GPbG7VK1ep2vh4Fv-puMcmFzhz0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=digital.try-me.store#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8ca5cbd3-ec16-4728-bedc-2bc0d82f0922@ru.faygo.bot:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=enterprisekitten.com&sid=6ba85179e30d4fc2#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://4550993c-2191-493a-a612-aaba4a4ec083@g11.steptofsvo.com:443?security=reality&encryption=none&pbk=ivgTfLR13A6xBsicIA28OPoav2tXlsstTTmGuETfnSk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=g11.steptofsvo.com&sid=6d6f13013d3e1d0c#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8ca5cbd3-ec16-4728-bedc-2bc0d82f0922@94.242.55.42:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=enterprisekitten.com&sid=6ba85179e30d4fc2#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://1f6531a1-a6eb-4274-9f51-4a0899456fcf@195.254.165.243:443?security=reality&encryption=none&pbk=zSjG6wndmLAzE8ykCBXpAm2eh0viWVSy3gt2juXF4EE&host=v2rayNplus--v2rayNplus--v2rayNplus&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=eaa8#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://f040b49a-14d3-4b83-af82-1f84ec7317c2@dashboard.netraidly.ru:40443?security=reality&encryption=none&pbk=1XGOxBopp223HFaTlswL3QE_1KW3WLgEbcHMA5cX9iM&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=80ba#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.34.23:443?path=%2F&security=tls&encryption=none&insecure=1&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=1&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://dc8eccdb-ecfa-435f-9ac1-5dc4882e7b51@162.19.228.119:80?path=%2Fhttp&security=&encryption=none&host=de.vpnbase.net&type=ws#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://ecad47b0-249e-0014-adff-e3c8f02b1897@185.93.33.7:443?security=reality&encryption=none&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&host=v_ngfree----------------------v_ngfree-v_ngfree----------------------v_ngfree-v_ngfree----------------------v_ngfree-v_ngfree----------------------v_ngfree&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=auto.quattro-tech.ru&sid=43dcff53849b81e6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://3e0cbd37-467f-4988-a72f-b37cd4a97959@nodedivice.chickenkiller.com:443?security=reality&encryption=none&pbk=IhbpvWBZmJEzDs4eI2zoFmL_a-1J_7Z7Sepyrn7-xF8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nodefulcrum.mooo.com&sid=6547735997055a35#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@188.114.96.3:443?path=%2Fassignment&security=tls&insecure=0&host=www.multiplydose.com&fp=chrome&type=ws&allowInsecure=0&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@173.245.59.1:443?path=%2FGOrbEh%23TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8dc7722c-2767-4eea-a28b-2f8daacc07e3@ronaldo15.fordnsdirect.shop:8880?mode=gun&security=&encryption=none&type=grpc#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://cbcf2255-6d66-4039-b7d6-c10d6ffc99e7@199.232.22.39:443?path=%2FTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%3Fed&security=tls&encryption=none&insecure=0&host=pan1.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.56.66:22222?security=&encryption=none&headerType=none&type=tcp#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@173.245.59.1:443?path=%2FGOrbEh&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://891710f4-45f3-41b1-99a6-6f1510f83c10@199.232.249.110:443?path=%2FTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%3Fed&security=tls&encryption=none&insecure=0&host=pan21.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=ssl.fastly.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://154c18ae-f5eb-4cfd-8429-1f582c93913b@62.238.41.102:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=bot.sobhanpor.ir#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.21.227.134:443?path=%2F%40NebulaVPNx&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://86208db7-8bbc-42c2-9eb2-ffe5675502c3@main.oneoker.com:443?mode=gun&security=reality&encryption=none&pbk=yiX2T6z3GavNIgnnxsoU57vgq2pdfngXAU83vhBDQlA&fp=chrome&type=grpc&serviceName=api.v1.StreamService&sni=main.oneoker.com&sid=a9b0c08836bad3c5#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://bbae962a-b6e9-46e6-990c-6abf13e6b075@pl1.buycloud.app:443?security=reality&encryption=none&pbk=JoIT56dCrKkeYJWSPA6-rllSqlXYKPg1rC2w7D_xogU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl1.buycloud.app&sid=212a8beb0ea4817b#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://aa28b265-baff-42e4-927e-7a8dee0ef623@152.53.0.209:443?security=reality&encryption=none&pbk=FW0Co-dGXLOCXJU7prlPavpooVfXc9VajRm41UnBDnk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=shuviu.de&sid=affc28b1a8c32c#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.17.162.18:8443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp41.cc.cd&type=ws&allowInsecure=0&sni=vp41.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@45.130.125.162:443?path=%2Fassignment&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&insecure=0&host=www.multiplydose.com&fp=chrome&type=ws&allowInsecure=0&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://a016ebaf-c6aa-4293-9e3a-cc254889de33@bot.sobhanpor.ir:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=bot.sobhanpor.ir#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.45.218:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@172.66.44.211:443?path=%2Fassignment&security=tls&insecure=0&host=www.multiplydose.com&type=ws&allowInsecure=0&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://ecad47b0-249e-0014-adff-e3c8f02b1897@185.93.33.7:443?security=reality&encryption=none&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=auto.quattro-tech.ru&sid=43dcff53849b81e6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://0b9bcbc1-b289-4a64-86fa-a5b731b65384@de.vrsvpn.com:443?security=reality&encryption=none&pbk=QocXHwad0mV7WA5jSAcqDac3uuVBEp1WF775-CilniE&host=v2rayNplus--v2rayNplus--v2rayNplus&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=web.max.ru&sid=45ba18f429ad1f28#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://Telegram-%40Cooonfig-%40Cooonfig@65.109.181.154:59849?security=&encryption=none&host=play.google.com&headerType=http&type=tcp#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@173.245.59.1:443?path=%2FGOrbEh&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://13b55e8e-fbea-4ee1-b6b7-115fa3043182@cz.srv.anti-zapret.com:443?security=reality&encryption=none&pbk=0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cz.srv.anti-zapret.com&sid=17faf32cb516c9cb#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://ecad47b0-249e-0014-adff-e3c8f02b1897@185.93.33.7:443?security=reality&encryption=none&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=auto.quattro-tech.ru&sid=43dcff53849b81e6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://t1k5znTjT8@212.227.98.235:4433?path=%2Ftrojan&security=none&host=sp.cloudv.qzz.io&type=ws#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://KV63147582@89.39.70.233:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=game-firefly.rooster465.autos#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.17.191.115:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp26.cc.cd&type=ws&allowInsecure=0&sni=vp26.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://13b55e8e-fbea-4ee1-b6b7-115fa3043182@cz.srv.anti-zapret.com:443?security=reality&encryption=none&pbk=0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cz.srv.anti-zapret.com&sid=17faf32cb516c9cb#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://14b59caf-a196-4ec2-8c70-c7b388062f5b@104.16.72.101:443?path=%2Frdfgtws&security=tls&encryption=none&insecure=0&host=vangoghhh.info&fp=chrome&type=ws&allowInsecure=0&sni=vangoghhh.info#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.18.152.225:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://1f6531a1-a6eb-4274-9f51-4a0899456fcf@195.254.165.243:443?security=reality&encryption=none&pbk=zSjG6wndmLAzE8ykCBXpAm2eh0viWVSy3gt2juXF4EE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=eaa8#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://0b9bcbc1-b289-4a64-86fa-a5b731b65384@lt.vrsvpn.com:443?security=reality&encryption=none&pbk=wcBiDeIWXUMKp2lkwYGnSOxHLVxS0IDEYeTGaEraUy8&host=v2rayNplus--v2rayNplus--v2rayNplus&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=web.max.ru&sid=15aa18f816ad1f81#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://ecad47b0-249e-0014-adff-e3c8f02b1897@185.93.33.7:443?security=reality&encryption=none&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&host=v_ngfree----------------------v_ngfree-v_ngfree----------------------v_ngfree-v_ngfree----------------------v_ngfree-v_ngfree----------------------v_ngfree&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=auto.quattro-tech.ru&sid=43dcff53849b81e6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://a1750ade-801f-4e3e-a5d2-de825771205d@151.80.147.30:443?security=reality&encryption=none&pbk=Ij3Iz1jqht6zLOy9uI0iusTy4n1oIr7gpgTwRTtA8kY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=speedtest.net&sid=42b395462da31c0e#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@104.26.15.137:443?path=%2Frsedgws&security=tls&encryption=none&insecure=0&host=shegeftihaaa.net&type=ws&allowInsecure=0&sni=shegeftihaaa.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://82ddfe27-2ad0-48cf-92a3-ed12ed426ba7@38.79.154.34:8585?security=reality&encryption=none&pbk=a20AW-pKrDkwITkp3eZ6WC809AYkNqoW1rs4AfLs73Y&fp=chrome&spx=%2Fdb79788184a60e3&type=grpc&sni=download.led.samsung.com&sid=3dcb65#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://e3c56988-5261-400f-b21b-6af5fa6efae1@130.49.185.196:443?security=reality&encryption=none&pbk=4ndg8TcyXMWmnEvthjh9mIWJ9mc85jzy_G9D4D5xGxM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=site.rumedia-cdn.com&sid=808a7e8a2e32c697#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.18.152.187:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.53.65:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://f798a2c4-c51b-409d-b349-ca8455b36796@104.26.14.85:8443?path=%2Fdownload.php%23TELEGRAM-PROXY_MTM%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=chopin.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=chopin.adaspoloandco.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.17.23.119:2053?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp42.cc.cd&type=ws&allowInsecure=0&sni=vp42.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://aa28b265-baff-42e4-927e-7a8dee0ef623@eventloophub.org:8443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=grpc&allowInsecure=0&sni=eventloophub.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@45.130.125.112:443?path=%2Fassignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@45.130.125.75:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8ad6f598-cd8d-4fca-848e-05fc9be15ff3@love.ns.cloudflare.com:443?path=%2Fsea&security=tls&encryption=none&insecure=0&host=gioub.moonleafbox-kilo.info&fp=chrome&type=ws&allowInsecure=0&sni=gioub.moonleafbox-kilo.info#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.16.72.41:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://bacd8811-1e50-46ec-accf-06149cbdc25d@news.netraidly.ru:40443?security=reality&encryption=none&pbk=BEJH_omzwWCjagdtfdm9-faqD8aOnoLtc-z1ovRXyVk&host=deepl.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=172e#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@2.144.21.112:40443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.123.79:22224?security=&encryption=none&headerType=none&type=tcp#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://663cf772-829c-4bc6-893d-b7d021d42f5b@www.leics.police.uk:443?path=%2F&security=tls&encryption=none&insecure=0&host=vp1.cc.cd&fp=chrome&type=ws&allowInsecure=0&sni=vp1.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@104.26.14.85:443?path=%2FGOrbEh&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://c8b5f6c9-83ff-4ca1-be9c-f997a5b2f692@5.253.66.203:443?security=reality&encryption=none&pbk=PDBVcDR6o01XUpdNNZ6rutJ_DBqnF7VcDuWceHIpyE8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-up.perecbass.ru&sid=8c4d9e1f#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://86208db7-8bbc-42c2-9eb2-ffe5675502c3@main.oneoker.com:443?mode=gun&security=reality&encryption=none&pbk=yiX2T6z3GavNIgnnxsoU57vgq2pdfngXAU83vhBDQlA&fp=firefox&type=grpc&serviceName=api.v1.StreamService&sni=main.oneoker.com&sid=a9b0c08836bad3c5#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@188.114.98.0:443?path=%2Fassignment&security=tls&insecure=0&type=ws&allowInsecure=0&sni=www.creationlong.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@165.215.250.14:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.40.84:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://14b59caf-a196-4ec2-8c70-c7b388062f5b@188.114.97.6:443?path=%2Frdfgtws&security=tls&encryption=none&insecure=0&host=vangoghhh.info&type=ws&allowInsecure=0&sni=vangoghhh.info#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@91.193.59.230:2087?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp14.cc.cd&type=ws&allowInsecure=0&sni=vp14.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@173.245.58.162:2087?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp36.cc.cd&type=ws&allowInsecure=0&sni=vp36.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@162.159.17.189:443?path=%2Fassignment&security=tls&insecure=0&host=www.multiplydose.com&type=ws&allowInsecure=0&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://ecad47b0-249e-0014-adff-e3c8f02b1897@185.93.33.7:443?security=reality&encryption=none&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=auto.quattro-tech.ru&sid=43dcff53849b81e6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.145.2:443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://ecad47b0-249e-000c-adff-e3c8f02b1897@185.231.101.85:8443?security=reality&encryption=none&pbk=10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=se.quattro-tech.ru&sid=43dcff53849b81e6#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.8.123:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.44.180:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://0272f158-a429-b951-f096-2e49159adef3@test-production-a4ad.up.railway.app:443?path=%2Fws%2F0272f158-a429-b951-f096-2e49159adef3&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=test-production-a4ad.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=test-production-a4ad.up.railway.app#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@www.ignitelimit.com:443?path=%2Fassignment&security=tls&insecure=1&type=ws&allowInsecure=1#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.16.72.2:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://c1000175-0b05-46e3-b0f5-1985ffa1ee55@sp.foot8all.ir:56625?mode=gun&security=reality&encryption=none&pbk=sVtMU2ZA5W6TLnBCZdgfXqDnOwWePrGVjSNnueDlYmM&fp=ios&type=grpc&sni=icloud.com&sid=abbb6e5e07cdf34b#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@173.245.58.87:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://ewpvezqjycgfeebg@38.79.154.34:1818?security=reality&pbk=_PvxwvgQue6Gt2nbnPXRtkmLVu_gH2-rBK_7lgUFXUY&host=v2rayNplus--v2rayNplus--v2rayNplus&headerType=none&fp=chrome&spx=%2F353add2ce7a3241&type=tcp&sni=www.cloudflare.com&sid=cee1b559#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.16.174.36:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7612dd26-d0ce-4fe0-be7c-d093bb8645da@91.193.59.120:443?path=Telegram%F0%9F%87%A8%F0%9F%87%B3%20%40VPNine1&security=tls&encryption=none&insecure=0&host=cf11.evan00.dpdns.org&type=ws&allowInsecure=0&sni=cf11.evan00.dpdns.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.66.45.6:443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.18.0.0:443?path=%2Ffp%3Dchrome&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://c1000175-0b05-46e3-b0f5-1985ffa1ee55@sp.foot8all.ir:56625?mode=gun&security=reality&encryption=none&pbk=sVtMU2ZA5W6TLnBCZdgfXqDnOwWePrGVjSNnueDlYmM&fp=chrome&type=grpc&sni=icloud.com&sid=abbb6e5e07cdf34b#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.153.159:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@188.164.248.172:2096?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp14.cc.cd&type=ws&allowInsecure=0&sni=vp14.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.145.158:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@172.66.47.69:443?path=%2Fassignment&security=tls&insecure=0&host=www.multiplydose.com&type=ws&allowInsecure=0&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.150.130:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.119:8443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.119:443?security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@betty.ns.cloudflare.com:443?path=%2Frsedgws&security=tls&encryption=none&insecure=0&host=shegeftihaaa.net&fp=chrome&type=ws&allowInsecure=0&sni=shegeftihaaa.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.119:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.19.230.21:443?path=%2Fassignment&security=tls&insecure=1&host=www.multiplydose.com&fp=chrome&type=ws&allowInsecure=1&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.101:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@162.159.45.62:8443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp20.cc.cd&type=ws&allowInsecure=0&sni=vp20.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.18.8.83:443?path=%2Fassignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@185.18.250.252:443?path=%2Fassignment&security=tls&insecure=0&type=ws&allowInsecure=0&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@162.159.38.133:2053?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp39.cc.cd&type=ws&allowInsecure=0&sni=vp39.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@162.159.38.230:8443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp14.cc.cd&type=ws&allowInsecure=0&sni=vp14.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://VPNCUSTOMIZE@162.159.38.183:443?mode=stream-one&path=%2Fconfig&security=tls&insecure=0&host=bvck-oizksj-swin-usje-c-o.offers.de5.net&type=xhttp&allowInsecure=0&sni=ww.offers.de5.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.145.186:443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed%3D512&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8f0560ec-ba22-4431-a6a7-318dc59d5233@185.8.106.163:443?security=reality&encryption=none&pbk=sviFnw0hrzXi4Df6Bs4MFFTuBmH2hwvquvFPNzhDcW8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fluxorbit-on.ru&sid=5e3ab3ab228625#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.11.57:2083?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8516c47e-a7a1-42f7-9c14-ae9b14873cc8@us-5.lemonbow.ru:443?security=reality&encryption=none&pbk=W8hnq0oVIPpRGyM8UUQuaAF2KKxl6C10yBgO911iFwM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.17.49.88:2053?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp27.cc.cd&type=ws&allowInsecure=0&sni=vp27.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.119:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://073d1d50-8478-47bf-a828-7a1b381931d5@104.17.147.22:443?path=%2Fodiyfws&security=tls&encryption=none&insecure=0&host=octopusss.net&fp=chrome&type=ws&allowInsecure=0&sni=octopusss.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@store.ubi.com:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@185.18.250.252:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.119:8443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.119:443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.16.148.207:8443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp32.cc.cd&type=ws&allowInsecure=0&sni=vp32.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.25:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.26.6.159:443?path=%2Fassignment&security=tls&insecure=0&host=www.creationlong.org&type=ws&allowInsecure=0&sni=www.creationlong.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@162.159.38.119:443?path=%2Fassignment&security=tls&insecure=0&host=www.creationlong.org&type=ws&allowInsecure=0&sni=www.creationlong.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@saas.sin.fan:443?security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.18.41.190:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@104.18.42.163:2095?path=%2F&security=&encryption=none&host=download.pusytroller.gq&type=ws#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@www.calmlunch.com:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@198.41.208.203:2087?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp39.cc.cd&type=ws&allowInsecure=0&sni=vp39.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://f667a096-5231-4cfb-8759-92bb32473139@77.91.68.70:55983?security=reality&encryption=none&pbk=nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=0e#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8516c47e-a7a1-42f7-9c14-ae9b14873cc8@ch-5.lemonbow.ru:443?security=reality&encryption=none&pbk=W8hnq0oVIPpRGyM8UUQuaAF2KKxl6C10yBgO911iFwM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b102311-43fd-4e8f-877e-8090623c101d@104.19.34.251:8443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=vp28.cc.cd&type=ws&allowInsecure=0&sni=vp28.cc.cd#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://c1000175-0b05-46e3-b0f5-1985ffa1ee55@cdn1.portalcode.ir:8443?mode=auto&path=%2F&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=132af752fb1a90a1.rainzone.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=132af752fb1a90a1.rainzone.ir#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@64.186.234.50:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://612d16de-aebd-4738-829e-533dbfa9e936@new.akinamo.willbe.sinitk.outforyou.ir:20580?security=reality&encryption=none&pbk=gqjS9wwxycF16Qf02GDt1UrvdrF_neQgj1Crduo_xB0&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=d5c1b9#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://14b59caf-a196-4ec2-8c70-c7b388062f5b@89.116.250.135:443?path=%2Frdfgtws%23TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=vangoghhh.info&type=ws&allowInsecure=0&sni=vangoghhh.info#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.18.12.149:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://6fdfdb73-51b0-4a14-89a5-c9355a0e0397@178.236.17.86:443?security=reality&encryption=none&pbk=vCxfuNNmogA1DlPkjvmKb7_hSgXqe4MboPfi2s1JZG0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=google.com&sid=b318242471ba4f5b#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.38.119:8443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://14b59caf-a196-4ec2-8c70-c7b388062f5b@45.8.211.217:443?path=%2Frdfgtws&security=tls&encryption=none&insecure=0&host=vangoghhh.info&type=ws&allowInsecure=0&sni=vangoghhh.info#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.214:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://CF68213490@54.255.216.250:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=musical-terrier.rooster465.autos#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@89.116.250.135:443?path=%2Frsedgws&security=tls&encryption=none&insecure=0&host=shegeftihaaa.net&fp=chrome&type=ws&allowInsecure=0&sni=shegeftihaaa.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.206:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b84db8b-65cd-4072-9c57-dadae303feec@104.17.74.206:8443?path=%2F&security=tls&encryption=none&insecure=0&host=free.isurux.dpdns.org&fp=chrome&type=ws&allowInsecure=0&sni=free.isurux.dpdns.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://14b59caf-a196-4ec2-8c70-c7b388062f5b@162.159.38.119:443?path=%2Frdfgtws&security=tls&encryption=none&insecure=0&host=vangoghhh.info&type=ws&allowInsecure=0&sni=vangoghhh.info#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@162.159.38.119:443?path=%2Frsedgws&security=tls&encryption=none&insecure=0&host=shegeftihaaa.net&fp=chrome&type=ws&allowInsecure=0&sni=shegeftihaaa.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://526d2855-c7d1-ecf3-e4f8-5a75f77d5bb3@140.235.168.9:993?security=reality&encryption=none&pbk=oE7ZEghzkaOUiw1q3PqBtpllP1NlPHLY8ydJRuICtko&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=speed.cloudflare.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8ad6f598-cd8d-4fca-848e-05fc9be15ff3@162.159.38.119:443?path=%2Fsea&security=tls&encryption=none&insecure=0&host=deicl.redstone-vex.sbs&fp=chrome&type=ws&allowInsecure=0&sni=deicl.redstone-vex.sbs#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://17d29827-7cf1-4115-b40d-548e10ec355d@billing.netraidly.ru:40443?security=reality&encryption=none&pbk=bjOGTQ4xsiFbyCPM_WzoK53L130rW5vZJtuYDJx_pkM&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=aa3c#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://8d5e7f2a-3c1b-4d9e-a6f8-2b5c0e7d4a19@43.164.0.59:666?path=%2Fproxy&security=tls&encryption=none&insecure=1&type=ws&allowInsecure=1&sni=43.164.0.59#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vmess://eyJhZGQiOiJqcDAxLnNjcG5iLnRvcCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoianAwMS5zY3BuYi50b3AiLCJpZCI6IjUzN2EwMzZmLWE0YWQtNDA1MS04MGM0LTAxMWE0NmM2MmJiMCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii81MzdhMDM2Zi1hNGFkLTQwNTEtODBjNC0wMTFhNDZjNjJiYjAtdm0iLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4+z77iPIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://PI36027154@52.194.192.245:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=exciting-grizzly.rooster465.autos#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?security=reality&encryption=none&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://CF68213490@43.207.117.135:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=eminent-panther.rooster465.autos#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://891710f4-45f3-41b1-99a6-6f1510f83c10@199.232.29.204:443?path=%2FTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%3Fed&security=tls&encryption=none&insecure=0&host=pan21.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=ssl.fastly.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@202.37.33.80:443?path=%2Fassignment&security=tls&insecure=0&host=www.creationlong.org&type=ws&allowInsecure=0&sni=www.creationlong.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@172.64.152.23:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://cbcf2255-6d66-4039-b7d6-c10d6ffc99e7@199.232.29.204:443?path=%2FTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%2CTELEGRAM_NUFiLTER%3Fed&security=tls&encryption=none&insecure=0&host=pan1.global.ssl.fastly.net&fp=firefox&type=ws&allowInsecure=0&sni=ssl.fastly.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7b84db8b-65cd-4072-9c57-dadae303feec@104.17.74.206:8443?path=%2F&security=tls&encryption=none&insecure=0&host=free.isurux.dpdns.org&fp=firefox&type=ws&allowInsecure=0&sni=free.isurux.dpdns.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://1f6531a1-a6eb-4274-9f51-4a0899456fcf@195.254.165.243:443?security=reality&encryption=none&pbk=zSjG6wndmLAzE8ykCBXpAm2eh0viWVSy3gt2juXF4EE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=eaa8#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://859a537b-09cf-4bce-8da4-ecbb72950e3a@159.195.46.178:443?security=reality&encryption=none&pbk=P5ceHLOW8Gmz45z-ozbm9T6xsdSsIGLB71-jMfSjCBQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=4.oncloudnineservicestreang.com&sid=04bc695105689674#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@172.67.180.92:443?path=%2Fassignment&security=tls&insecure=0&host=www.multiplydose.com&fp=chrome&type=ws&allowInsecure=0&sni=www.multiplydose.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@45.130.125.207:8443?path=%2F%3FTELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI%3Fed&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://XG59623478@3.249.67.252:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=singular-lark.rooster465.autos#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://7612dd26-d0ce-4fe0-be7c-d093bb8645da@172.64.146.59:2087?path=%2Fproxyip%3DProxyIP.US.cmliussss.net&security=tls&alpn=h3&encryption=none&insecure=0&host=cf11.evan00.dpdns.org&fp=firefox&type=ws&allowInsecure=0&sni=cf11.evan00.dpdns.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@104.26.14.85:443?path=%2FGOrbEh&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.144.82:443?path=%2F&security=tls&encryption=none&insecure=1&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=1&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@141.101.90.101:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.18.42.98:443?path=%2F&security=tls&encryption=none&insecure=1&host=t1s1.rittbo.kdns.fr&type=ws&allowInsecure=1&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.17.122.18:443?path=%2Ffp&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://72d1797c-cef8-410a-b8fd-db9104dc3cb0@108.162.192.75:443?path=%2Fjdhfyws&security=tls&encryption=none&insecure=0&host=amooaliii.net&type=ws&allowInsecure=0&sni=amooaliii.net#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q@185.137.157.142:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@yx.cloudflare.182682.xyz:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+trojan://humanity@104.20.6.134:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.creationlong.org#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://b2f6aa3a-2550-4a1c-b2c0-1c94b1207217@173.245.58.75:443?path=%2Fhdgrbws&security=tls&encryption=none&insecure=0&host=terazhediii.info&fp=chrome&type=ws&allowInsecure=0&sni=terazhediii.info#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F
+vless://bc6e7cf0-9526-4fea-b2e3-5bcf992c565e@blog.webex.com:443?path=%2Fmy-kc&security=tls&encryption=none&insecure=0&host=blog.webex.com.yxls.eu.cc&fp=chrome&type=ws&allowInsecure=0&sni=blog.webex.com.yxls.eu.cc#%25E2%259D%2584%25EF%25B8%258FTEL%2520%253A%2520%2540infinity_tunnle%25E2%259D%2584%25EF%25B8%258F`;
+
+
+
+/*
+
+ادامه JavaScript در پارت‌های بعدی اضافه می‌شود.
+
+*/
+
+// =================================
+// BASIC INITIAL SETUP
+// =================================
+
+
+// جلوگیری از انتخاب ناخواسته متن هنگام کلیک روی دکمه
+
+document.addEventListener("selectstart", function(e){
+
+    e.preventDefault();
+
+});
+
+
+
+// آماده‌سازی دکمه اصلی
+
+const copyButton = document.querySelector(".copyButton");
+
+
+
+// وضعیت اولیه دکمه
+
+let copied = false;
+
+
+
+// افکت اولیه هنگام ورود صفحه
+
+window.addEventListener("load",()=>{
+
+
+    document.body.style.opacity="0";
+
+
+    setTimeout(()=>{
+
+        document.body.style.transition="1.5s";
+
+        document.body.style.opacity="1";
+
+
+    },100);
+
+
+});
+
+
+
+
+// =================================
+// MOUSE PARALLAX PREPARATION
+// =================================
+
+
+// مختصات موس برای افکت‌های فضایی آینده
+
+let mouseX = 0;
+
+let mouseY = 0;
+
+
+
+document.addEventListener("mousemove",(event)=>{
+
+
+    mouseX = event.clientX;
+
+    mouseY = event.clientY;
+
+
+
+});
+
+
+
+
+// =================================
+// CONFIG COPY SYSTEM
+// =================================
+
+
+// سیستم اصلی کپی در پارت‌های بعدی کامل‌تر می‌شود
+
+copyButton.addEventListener("click",()=>{
+
+
+    if(copied) return;
+
+
+
+    navigator.clipboard.writeText(configs);
+
+
+
+    copied=true;
+
+
+
+    copyButton.innerHTML="Copied Successfully ✓";
+
+
+
+    setTimeout(()=>{
+
+
+        copyButton.innerHTML="Click To Copy Configs";
+
+        copied=false;
+
+
+
+    },2500);
+
+
+
+});
+
+// =================================
+// STAR FIELD ENGINE
+// =================================
+
+
+const starsContainer = document.getElementById("space");
+
+
+
+function createStars(amount, sizeMin, sizeMax, speedMin, speedMax){
+
+
+    const layer = document.createElement("div");
+
+
+    layer.className="star-layer";
+
+
+    layer.style.position="absolute";
+
+    layer.style.inset="0";
+
+
+
+    for(let i=0;i<amount;i++){
+
+
+        const star=document.createElement("div");
+
+
+        star.className="star";
+
+
+
+        const size = 
+        Math.random()*(sizeMax-sizeMin)+sizeMin;
+
+
+
+        star.style.width=size+"px";
+
+        star.style.height=size+"px";
+
+
+
+        star.style.left=
+        Math.random()*100+"%";
+
+
+
+        star.style.top=
+        Math.random()*100+"%";
+
+
+
+        const duration=
+        Math.random()*(speedMax-speedMin)+speedMin;
+
+
+
+        star.style.animationDuration=
+        duration+"s";
+
+
+
+        star.style.animationDelay=
+        Math.random()*5+"s";
+
+
+
+        layer.appendChild(star);
+
+
+    }
+
+
+
+    starsContainer.appendChild(layer);
+
+
+}
+
+
+
+// سه لایه ستاره برای ایجاد عمق
+
+
+createStars(120,1,2,2,5);
+
+
+createStars(80,1.5,3,4,8);
+
+
+createStars(35,2,4,6,12);
+
+
+
+
+
+// =================================
+// STAR STYLE INJECTION
+// =================================
+
+
+const starStyle=document.createElement("style");
+
+
+starStyle.innerHTML=`
+
+.star-layer{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+}
+
+
+.star{
+
+position:absolute;
+
+background:white;
+
+border-radius:50%;
+
+box-shadow:
+
+0 0 8px white,
+
+0 0 15px rgba(120,180,255,.8);
+
+animation:starBlink infinite ease-in-out;
+
+}
+
+
+
+@keyframes starBlink{
+
+
+0%,100%{
+
+opacity:.25;
+
+transform:scale(.8);
+
+}
+
+
+50%{
+
+opacity:1;
+
+transform:scale(1.5);
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(starStyle);
+
+
+
+
+// =================================
+// SPACE DEPTH MOVEMENT
+// =================================
+
+
+const spaceLayers=
+document.querySelectorAll(".star-layer");
+
+
+
+document.addEventListener("mousemove",(e)=>{
+
+
+    const x =
+    (e.clientX / window.innerWidth - .5);
+
+
+
+    const y =
+    (e.clientY / window.innerHeight - .5);
+
+
+
+    spaceLayers.forEach((layer,index)=>{
+
+
+        const depth=(index+1)*8;
+
+
+
+        layer.style.transform=
+        `translate(${x*depth}px,${y*depth}px)`;
+
+
+    });
+
+
+});
+// =================================
+// SHOOTING STARS ENGINE
+// =================================
+
+
+function createShootingStar(){
+
+
+    const star = document.createElement("div");
+
+
+    star.className="shooting-star";
+
+
+    star.style.left =
+    Math.random()*100 + "%";
+
+
+    star.style.top =
+    Math.random()*60 + "%";
+
+
+    star.style.animationDuration =
+    (Math.random()*2+2)+"s";
+
+
+    document.getElementById("space")
+    .appendChild(star);
+
+
+
+    setTimeout(()=>{
+
+        star.remove();
+
+    },4000);
+
+
+}
+
+
+
+setInterval(()=>{
+
+
+    createShootingStar();
+
+
+},2500);
+
+
+
+
+
+// =================================
+// SHOOTING STAR STYLE
+// =================================
+
+
+const shootingStyle=document.createElement("style");
+
+
+shootingStyle.innerHTML=`
+
+.shooting-star{
+
+
+position:absolute;
+
+
+width:180px;
+
+
+height:2px;
+
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+white,
+
+transparent
+
+);
+
+
+transform:rotate(-35deg);
+
+
+filter:
+
+drop-shadow(0 0 8px white);
+
+
+animation:
+
+shoot linear forwards;
+
+
+}
+
+
+@keyframes shoot{
+
+
+0%{
+
+
+transform:
+
+translate(0,0)
+rotate(-35deg);
+
+
+opacity:0;
+
+
+}
+
+
+
+20%{
+
+
+opacity:1;
+
+
+}
+
+
+
+100%{
+
+
+transform:
+
+translate(-500px,500px)
+rotate(-35deg);
+
+
+opacity:0;
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(shootingStyle);
+
+
+
+
+
+// =================================
+// FLOATING SPACE PARTICLES
+// =================================
+
+
+function createParticles(count){
+
+
+    for(let i=0;i<count;i++){
+
+
+        const particle=
+        document.createElement("div");
+
+
+        particle.className="particle";
+
+
+
+        particle.style.left=
+        Math.random()*100+"%";
+
+
+        particle.style.top=
+        Math.random()*100+"%";
+
+
+        particle.style.animationDelay=
+        Math.random()*10+"s";
+
+
+        particle.style.animationDuration=
+        (Math.random()*15+10)+"s";
+
+
+
+        document
+        .getElementById("space")
+        .appendChild(particle);
+
+
+    }
+
+}
+
+
+
+createParticles(80);
+
+
+
+
+
+const particleStyle=document.createElement("style");
+
+
+particleStyle.innerHTML=`
+
+.particle{
+
+
+position:absolute;
+
+
+width:3px;
+
+
+height:3px;
+
+
+background:white;
+
+
+border-radius:50%;
+
+
+opacity:.4;
+
+
+animation:
+
+floatParticle infinite linear;
+
+
+box-shadow:
+
+0 0 8px white;
+
+
+}
+
+
+
+@keyframes floatParticle{
+
+
+0%{
+
+
+transform:
+
+translateY(0)
+scale(1);
+
+
+}
+
+
+
+50%{
+
+
+transform:
+
+translateY(-120px)
+scale(1.5);
+
+
+}
+
+
+
+100%{
+
+
+transform:
+
+translateY(0)
+scale(1);
+
+
+}
+
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(particleStyle);
+// =================================
+// GALAXY MOTION EFFECT
+// =================================
+
+
+const spaceBackground =
+document.getElementById("space");
+
+
+let rotation = 0;
+
+
+
+function animateGalaxy(){
+
+
+    rotation += 0.002;
+
+
+
+    spaceBackground.style.transform =
+    `rotate(${rotation}deg) scale(1.05)`;
+
+
+
+    requestAnimationFrame(animateGalaxy);
+
+
+}
+
+
+
+animateGalaxy();
+
+
+
+
+
+// =================================
+// MOUSE PARALLAX SYSTEM
+// =================================
+
+
+const nebulaLayers =
+document.querySelectorAll(".nebula");
+
+
+
+document.addEventListener("mousemove",(event)=>{
+
+
+    const x =
+    (event.clientX / window.innerWidth - 0.5);
+
+
+
+    const y =
+    (event.clientY / window.innerHeight - 0.5);
+
+
+
+    nebulaLayers.forEach((layer,index)=>{
+
+
+        const power =
+        (index+1)*35;
+
+
+
+        layer.style.transform =
+        `translate(${x*power}px,${y*power}px)`;
+
+
+    });
+
+
+});
+
+
+
+
+
+// =================================
+// CENTER BUTTON ENERGY EFFECT
+// =================================
+
+
+const buttonGlow =
+document.createElement("div");
+
+
+
+buttonGlow.className="button-glow";
+
+
+
+document.querySelector(".center")
+.appendChild(buttonGlow);
+
+
+
+
+
+const glowStyle =
+document.createElement("style");
+
+
+
+glowStyle.innerHTML=`
+
+.button-glow{
+
+
+position:absolute;
+
+
+width:420px;
+
+
+height:140px;
+
+
+border-radius:50%;
+
+
+background:
+
+radial-gradient(
+
+circle,
+
+rgba(0,170,255,.25),
+
+transparent 70%
+
+);
+
+
+filter:blur(35px);
+
+
+z-index:-1;
+
+
+animation:
+
+pulseGlow 3s infinite;
+
+
+}
+
+
+
+@keyframes pulseGlow{
+
+
+0%,100%{
+
+
+transform:scale(.9);
+
+
+opacity:.5;
+
+
+}
+
+
+
+50%{
+
+
+transform:scale(1.2);
+
+
+opacity:1;
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(glowStyle);
+
+
+
+
+
+// =================================
+// BUTTON RIPPLE EFFECT
+// =================================
+
+
+copyButton.addEventListener("click",(event)=>{
+
+
+    const ripple =
+    document.createElement("span");
+
+
+
+    ripple.className="ripple";
+
+
+
+    const rect =
+    copyButton.getBoundingClientRect();
+
+
+
+    ripple.style.left =
+    event.clientX - rect.left +"px";
+
+
+
+    ripple.style.top =
+    event.clientY - rect.top +"px";
+
+
+
+    copyButton.appendChild(ripple);
+
+
+
+    setTimeout(()=>{
+
+
+        ripple.remove();
+
+
+    },700);
+
+
+});
+
+
+
+
+
+const rippleStyle =
+document.createElement("style");
+
+
+
+rippleStyle.innerHTML=`
+
+.copyButton{
+
+overflow:hidden;
+
+}
+
+
+
+.ripple{
+
+
+position:absolute;
+
+
+width:20px;
+
+
+height:20px;
+
+
+border-radius:50%;
+
+
+background:
+
+rgba(255,255,255,.7);
+
+
+transform:
+
+translate(-50%,-50%);
+
+
+animation:
+
+rippleEffect .7s linear;
+
+
+}
+
+
+
+@keyframes rippleEffect{
+
+
+from{
+
+
+width:20px;
+
+height:20px;
+
+opacity:1;
+
+
+}
+
+
+
+to{
+
+
+width:400px;
+
+height:400px;
+
+opacity:0;
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(rippleStyle);
+// =================================
+// 3D PLANET ENGINE
+// =================================
+
+
+const planet =
+document.createElement("div");
+
+
+planet.className="planet";
+
+
+
+document.getElementById("space")
+.appendChild(planet);
+
+
+
+
+
+// ساخت حلقه سیاره
+
+
+const ring =
+document.createElement("div");
+
+
+ring.className="planet-ring";
+
+
+planet.appendChild(ring);
+
+
+
+
+
+// ساخت اتمسفر نورانی
+
+
+const atmosphere =
+document.createElement("div");
+
+
+atmosphere.className="planet-atmosphere";
+
+
+planet.appendChild(atmosphere);
+
+
+
+
+
+const planetStyle =
+document.createElement("style");
+
+
+
+planetStyle.innerHTML=`
+
+.planet{
+
+
+position:absolute;
+
+
+width:240px;
+
+
+height:240px;
+
+
+border-radius:50%;
+
+
+right:12%;
+
+
+top:28%;
+
+
+background:
+
+
+radial-gradient(
+
+circle at 30% 30%,
+
+#8ecbff 0%,
+
+#2860a8 25%,
+
+#102040 55%,
+
+#02050c 100%
+
+);
+
+
+
+box-shadow:
+
+
+inset -40px -40px 80px #000,
+
+
+0 0 80px rgba(40,120,255,.7);
+
+
+
+animation:
+
+planetFloat 8s ease-in-out infinite;
+
+
+overflow:visible;
+
+
+}
+
+
+
+.planet::before{
+
+
+content:"";
+
+
+position:absolute;
+
+
+inset:0;
+
+
+border-radius:50%;
+
+
+background:
+
+
+linear-gradient(
+
+120deg,
+
+transparent,
+
+rgba(255,255,255,.25),
+
+transparent
+
+);
+
+
+
+animation:
+
+planetLight 7s linear infinite;
+
+
+}
+
+
+
+.planet-ring{
+
+
+position:absolute;
+
+
+width:360px;
+
+
+height:80px;
+
+
+border-radius:50%;
+
+
+border:3px solid rgba(150,220,255,.45);
+
+
+left:-60px;
+
+
+top:80px;
+
+
+transform:
+
+rotate(-20deg);
+
+
+box-shadow:
+
+0 0 30px rgba(100,200,255,.4);
+
+
+}
+
+
+
+.planet-atmosphere{
+
+
+position:absolute;
+
+
+inset:-20px;
+
+
+border-radius:50%;
+
+
+border:15px solid rgba(80,170,255,.12);
+
+
+filter:blur(5px);
+
+
+}
+
+
+
+@keyframes planetFloat{
+
+
+0%,100%{
+
+
+transform:translateY(0);
+
+
+}
+
+
+
+50%{
+
+
+transform:translateY(-25px);
+
+
+}
+
+
+}
+
+
+
+@keyframes planetLight{
+
+
+0%{
+
+
+transform:translateX(-100%);
+
+
+}
+
+
+
+100%{
+
+
+transform:translateX(100%);
+
+
+}
+
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(planetStyle);
+
+
+
+
+
+// =================================
+// PLANET MOUSE PARALLAX
+// =================================
+
+
+document.addEventListener("mousemove",(event)=>{
+
+
+const px =
+(event.clientX / window.innerWidth - .5)*40;
+
+
+const py =
+(event.clientY / window.innerHeight - .5)*40;
+
+
+
+planet.style.transform =
+
+`translate(${px}px,${py}px)`;
+
+
+});
+// =================================
+// SMALL PLANETS SYSTEM
+// =================================
+
+
+function createSmallPlanet(size, x, y, color, speed){
+
+
+    const p =
+    document.createElement("div");
+
+
+    p.className="small-planet";
+
+
+    p.style.width=size+"px";
+
+    p.style.height=size+"px";
+
+
+    p.style.left=x+"%";
+
+    p.style.top=y+"%";
+
+
+    p.style.background=color;
+
+
+    p.style.animationDuration=speed+"s";
+
+
+
+    document
+    .getElementById("space")
+    .appendChild(p);
+
+
+}
+
+
+
+createSmallPlanet(
+70,
+18,
+65,
+"radial-gradient(circle at 30% 30%,#ffdc9b,#b35424,#090000)",
+14
+);
+
+
+
+createSmallPlanet(
+45,
+75,
+72,
+"radial-gradient(circle at 35% 35%,#b6f2ff,#2776b8,#020814)",
+11
+);
+
+
+
+createSmallPlanet(
+25,
+82,
+30,
+"radial-gradient(circle at 40% 40%,#fff,#6b50ff,#090012)",
+8
+);
+
+
+
+
+
+const smallPlanetStyle =
+document.createElement("style");
+
+
+smallPlanetStyle.innerHTML=`
+
+.small-planet{
+
+
+position:absolute;
+
+
+border-radius:50%;
+
+
+box-shadow:
+
+inset -15px -15px 25px #000,
+
+0 0 30px rgba(100,180,255,.35);
+
+
+animation:
+
+smallPlanetMove infinite ease-in-out;
+
+
+}
+
+
+
+@keyframes smallPlanetMove{
+
+
+0%,100%{
+
+
+transform:translateY(0);
+
+
+}
+
+
+
+50%{
+
+
+transform:translateY(-18px);
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(smallPlanetStyle);
+
+
+
+
+
+// =================================
+// STAR DUST BELT
+// =================================
+
+
+const dustContainer =
+document.createElement("div");
+
+
+dustContainer.className="dust-belt";
+
+
+document
+.getElementById("space")
+.appendChild(dustContainer);
+
+
+
+
+
+for(let i=0;i<160;i++){
+
+
+    const dust =
+    document.createElement("span");
+
+
+    dust.className="dust";
+
+
+    dust.style.transform =
+    `rotate(${Math.random()*360}deg)
+    translateX(${Math.random()*350+150}px)`;
+
+
+    dust.style.animationDelay =
+    Math.random()*5+"s";
+
+
+    dustContainer.appendChild(dust);
+
+
+}
+
+
+
+
+const dustStyle =
+document.createElement("style");
+
+
+dustStyle.innerHTML=`
+
+.dust-belt{
+
+
+position:absolute;
+
+
+left:50%;
+
+
+top:50%;
+
+
+width:20px;
+
+
+height:20px;
+
+
+animation:
+
+rotateDust 80s linear infinite;
+
+
+}
+
+
+
+.dust{
+
+
+position:absolute;
+
+
+width:2px;
+
+
+height:2px;
+
+
+background:white;
+
+
+border-radius:50%;
+
+
+box-shadow:
+
+0 0 5px white;
+
+
+}
+
+
+
+@keyframes rotateDust{
+
+
+from{
+
+
+transform:rotate(0deg);
+
+
+}
+
+
+to{
+
+
+transform:rotate(360deg);
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(dustStyle);
+
+
+
+
+
+// =================================
+// SCREEN GLOW
+// =================================
+
+
+const screenGlow =
+document.createElement("div");
+
+
+screenGlow.className="screen-glow";
+
+
+document.body.appendChild(screenGlow);
+
+
+
+const screenGlowStyle =
+document.createElement("style");
+
+
+screenGlowStyle.innerHTML=`
+
+.screen-glow{
+
+
+position:fixed;
+
+
+inset:0;
+
+
+pointer-events:none;
+
+
+background:
+
+
+radial-gradient(
+
+circle,
+
+transparent 45%,
+
+rgba(0,0,0,.65)
+
+);
+
+
+z-index:50;
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(screenGlowStyle);
+// =================================
+// ADVANCED COPY FEEDBACK
+// =================================
+
+
+const originalText =
+"Click To Copy Configs";
+
+
+
+copyButton.addEventListener("click",()=>{
+
+
+    copyButton.style.boxShadow =
+
+    `
+    0 0 80px rgba(0,255,180,.8),
+    inset 0 0 30px rgba(255,255,255,.2)
+    `;
+
+
+
+    setTimeout(()=>{
+
+
+        copyButton.style.boxShadow =
+
+        `
+        0 0 35px rgba(0,170,255,.3),
+        inset 0 0 20px rgba(255,255,255,.08)
+        `;
+
+
+
+    },1500);
+
+
+
+});
+
+
+
+
+
+// =================================
+// RANDOM LIGHT PARTICLES
+// =================================
+
+
+function createLightParticle(){
+
+
+    const light =
+    document.createElement("div");
+
+
+    light.className="light-particle";
+
+
+
+    light.style.left =
+    Math.random()*100+"%";
+
+
+
+    light.style.top =
+    Math.random()*100+"%";
+
+
+
+    light.style.animationDuration =
+    (Math.random()*8+5)+"s";
+
+
+
+    document
+    .getElementById("space")
+    .appendChild(light);
+
+
+
+    setTimeout(()=>{
+
+        light.remove();
+
+    },12000);
+
+
+}
+
+
+
+setInterval(()=>{
+
+
+    createLightParticle();
+
+
+},700);
+
+
+
+
+
+const lightParticleStyle =
+document.createElement("style");
+
+
+
+lightParticleStyle.innerHTML=`
+
+.light-particle{
+
+
+position:absolute;
+
+
+width:5px;
+
+
+height:5px;
+
+
+border-radius:50%;
+
+
+background:white;
+
+
+opacity:.7;
+
+
+box-shadow:
+
+
+0 0 15px #8ed8ff;
+
+
+animation:
+
+lightMove infinite ease-in-out;
+
+
+}
+
+
+
+@keyframes lightMove{
+
+
+0%{
+
+
+transform:
+
+translateY(0)
+scale(.5);
+
+
+opacity:0;
+
+
+}
+
+
+
+30%{
+
+
+opacity:1;
+
+
+}
+
+
+
+100%{
+
+
+transform:
+
+translateY(-180px)
+scale(1.8);
+
+
+opacity:0;
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(lightParticleStyle);
+
+
+
+
+
+// =================================
+// SPACE INTRO ANIMATION
+// =================================
+
+
+window.addEventListener("load",()=>{
+
+
+    document.querySelector(".center")
+    .style.animation=
+    "centerAppear 2s ease forwards";
+
+
+
+});
+
+
+
+const introStyle =
+document.createElement("style");
+
+
+introStyle.innerHTML=`
+
+.center{
+
+
+opacity:0;
+
+
+}
+
+
+
+@keyframes centerAppear{
+
+
+0%{
+
+
+opacity:0;
+
+
+transform:
+
+translate(-50%,-30%)
+scale(.7);
+
+
+}
+
+
+
+100%{
+
+
+opacity:1;
+
+
+transform:
+
+translate(-50%,-50%)
+scale(1);
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(introStyle);
+// =================================
+// PERFORMANCE CONTROL
+// =================================
+
+
+let animationActive = true;
+
+
+
+document.addEventListener("visibilitychange",()=>{
+
+
+    if(document.hidden){
+
+
+        animationActive=false;
+
+
+    }else{
+
+
+        animationActive=true;
+
+
+    }
+
+
+});
+
+
+
+
+
+// =================================
+// SMOOTH SPACE MOVEMENT
+// =================================
+
+
+let targetX=0;
+
+let targetY=0;
+
+let currentX=0;
+
+let currentY=0;
+
+
+
+document.addEventListener("mousemove",(e)=>{
+
+
+    targetX =
+    (e.clientX/window.innerWidth-.5)*30;
+
+
+    targetY =
+    (e.clientY/window.innerHeight-.5)*30;
+
+
+});
+
+
+
+function smoothMovement(){
+
+
+    currentX +=
+    (targetX-currentX)*0.03;
+
+
+    currentY +=
+    (targetY-currentY)*0.03;
+
+
+
+    document.querySelectorAll(".small-planet,.planet")
+    .forEach((item,index)=>{
+
+
+        const power=(index+1)*0.4;
+
+
+        item.style.marginLeft=
+        currentX*power+"px";
+
+
+        item.style.marginTop=
+        currentY*power+"px";
+
+
+    });
+
+
+
+    requestAnimationFrame(smoothMovement);
+
+
+}
+
+
+
+smoothMovement();
+
+
+
+
+
+// =================================
+// FINAL SPACE COLOR SHIFT
+// =================================
+
+
+const colorLayer =
+document.createElement("div");
+
+
+
+colorLayer.className="color-layer";
+
+
+
+document.body.appendChild(colorLayer);
+
+
+
+
+
+const colorStyle =
+document.createElement("style");
+
+
+
+colorStyle.innerHTML=`
+
+.color-layer{
+
+
+position:fixed;
+
+
+inset:0;
+
+
+pointer-events:none;
+
+
+background:
+
+
+linear-gradient(
+
+120deg,
+
+rgba(0,140,255,.04),
+
+rgba(140,0,255,.05),
+
+rgba(0,255,255,.03)
+
+);
+
+
+mix-blend-mode:screen;
+
+
+animation:
+
+colorShift 12s infinite alternate;
+
+
+z-index:20;
+
+
+}
+
+
+
+@keyframes colorShift{
+
+
+0%{
+
+
+opacity:.4;
+
+
+}
+
+
+100%{
+
+
+opacity:1;
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(colorStyle);
+// =================================
+// HOLOGRAM UI EFFECT
+// =================================
+
+
+const holo =
+document.createElement("div");
+
+
+holo.className="hologram-ring";
+
+
+document.querySelector(".center")
+.appendChild(holo);
+
+
+
+
+
+const holoStyle =
+document.createElement("style");
+
+
+
+holoStyle.innerHTML=`
+
+.hologram-ring{
+
+
+position:absolute;
+
+
+width:470px;
+
+
+height:470px;
+
+
+border-radius:50%;
+
+
+border:
+
+1px solid rgba(0,180,255,.15);
+
+
+box-shadow:
+
+
+0 0 60px rgba(0,180,255,.12),
+
+
+inset 0 0 60px rgba(120,0,255,.12);
+
+
+
+animation:
+
+rotateHolo 20s linear infinite;
+
+
+pointer-events:none;
+
+
+}
+
+
+
+.hologram-ring::before{
+
+
+content:"";
+
+
+position:absolute;
+
+
+inset:25px;
+
+
+border-radius:50%;
+
+
+border:
+
+1px dashed rgba(255,255,255,.15);
+
+
+animation:
+
+rotateHoloReverse 15s linear infinite;
+
+
+}
+
+
+
+@keyframes rotateHolo{
+
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+
+}
+
+
+
+@keyframes rotateHoloReverse{
+
+
+from{
+
+transform:rotate(360deg);
+
+}
+
+
+to{
+
+transform:rotate(0deg);
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(holoStyle);
+
+
+
+
+
+// =================================
+// BUTTON TEXT ANIMATION
+// =================================
+
+
+let textState=false;
+
+
+
+copyButton.addEventListener("mouseenter",()=>{
+
+
+    if(!copied){
+
+
+        copyButton.innerHTML=
+        "Copy All Configs";
+
+
+    }
+
+
+});
+
+
+
+
+
+copyButton.addEventListener("mouseleave",()=>{
+
+
+    if(!copied){
+
+
+        copyButton.innerHTML=
+        originalText;
+
+
+    }
+
+
+});
+
+
+
+
+
+// =================================
+// SUCCESS MESSAGE SYSTEM
+// =================================
+
+
+const message =
+document.createElement("div");
+
+
+message.className="copy-message";
+
+
+message.innerHTML=
+"CONFIGS COPIED SUCCESSFULLY";
+
+
+
+document.body.appendChild(message);
+
+
+
+
+
+const messageStyle =
+document.createElement("style");
+
+
+
+messageStyle.innerHTML=`
+
+.copy-message{
+
+
+position:fixed;
+
+
+top:35px;
+
+
+left:50%;
+
+
+transform:
+
+translateX(-50%)
+translateY(-40px);
+
+
+
+padding:
+
+14px 35px;
+
+
+border-radius:30px;
+
+
+background:
+
+rgba(255,255,255,.08);
+
+
+border:
+
+1px solid rgba(255,255,255,.2);
+
+
+backdrop-filter:
+
+blur(15px);
+
+
+
+color:white;
+
+
+font-size:14px;
+
+
+font-weight:600;
+
+
+
+opacity:0;
+
+
+transition:.5s;
+
+
+
+box-shadow:
+
+
+0 0 40px rgba(0,200,255,.35);
+
+
+z-index:200;
+
+
+}
+
+
+
+.copy-message.show{
+
+
+opacity:1;
+
+
+transform:
+
+translateX(-50%)
+translateY(0);
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(messageStyle);
+
+
+
+
+
+// نمایش پیام بعد از کپی
+
+
+copyButton.addEventListener("click",()=>{
+
+
+    message.classList.add("show");
+
+
+
+    setTimeout(()=>{
+
+
+        message.classList.remove("show");
+
+
+    },2500);
+
+
+});
+// =================================
+// RESPONSIVE SPACE SCALING
+// =================================
+
+
+function responsiveSpace(){
+
+
+    const width =
+    window.innerWidth;
+
+
+
+    const planet =
+    document.querySelector(".planet");
+
+
+
+    const holo =
+    document.querySelector(".hologram-ring");
+
+
+
+    if(width < 700){
+
+
+        if(planet){
+
+
+            planet.style.width="150px";
+
+            planet.style.height="150px";
+
+
+        }
+
+
+
+        if(holo){
+
+
+            holo.style.width="330px";
+
+            holo.style.height="330px";
+
+
+        }
+
+
+    }
+
+
+
+}
+
+
+
+window.addEventListener(
+"resize",
+responsiveSpace
+);
+
+
+responsiveSpace();
+
+
+
+
+
+// =================================
+// BUTTON BREATHING EFFECT
+// =================================
+
+
+const breathingStyle =
+document.createElement("style");
+
+
+
+breathingStyle.innerHTML=`
+
+.copyButton{
+
+
+animation:
+
+buttonBreath 4s infinite;
+
+
+}
+
+
+
+@keyframes buttonBreath{
+
+
+0%,100%{
+
+
+filter:
+
+brightness(1);
+
+
+}
+
+
+
+50%{
+
+
+filter:
+
+brightness(1.25);
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(breathingStyle);
+
+
+
+
+
+// =================================
+// RANDOM STAR COLOR VARIATION
+// =================================
+
+
+document.querySelectorAll(".star")
+.forEach(star=>{
+
+
+    const colors=[
+
+    "#ffffff",
+
+    "#8ed8ff",
+
+    "#c9b8ff"
+
+    ];
+
+
+
+    star.style.background =
+    colors[
+    Math.floor(
+    Math.random()*colors.length
+    )
+    ];
+
+
+
+});
+
+
+
+
+
+// =================================
+// PLANET LIGHT FOLLOW
+// =================================
+
+
+document.addEventListener("mousemove",(e)=>{
+
+
+    const planet =
+    document.querySelector(".planet");
+
+
+
+    if(!planet)return;
+
+
+
+    const x =
+    e.clientX/window.innerWidth;
+
+
+
+    const y =
+    e.clientY/window.innerHeight;
+
+
+
+    planet.style.filter=
+
+    `brightness(${1+
+    x*.25})
+    saturate(${1+
+    y*.4})`;
+
+
+
+});
+// =================================
+// SPACE AUDIOLESS INTERACTION FX
+// =================================
+
+
+// ایجاد لرزش بسیار کم هنگام کلیک
+
+copyButton.addEventListener("click",()=>{
+
+
+    copyButton.animate(
+
+    [
+
+        {
+            transform:"scale(1)"
+        },
+
+        {
+            transform:"scale(.94)"
+        },
+
+        {
+            transform:"scale(1)"
+        }
+
+    ],
+
+    {
+
+        duration:300,
+
+        easing:"ease-out"
+
+    }
+
+    );
+
+
+});
+
+
+
+
+
+// =================================
+// CURSOR LIGHT TRAIL
+// =================================
+
+
+let lastTrail = 0;
+
+
+
+document.addEventListener("mousemove",(e)=>{
+
+
+    const now =
+    Date.now();
+
+
+
+    if(now-lastTrail < 80)
+    return;
+
+
+
+    lastTrail=now;
+
+
+
+    const trail =
+    document.createElement("div");
+
+
+
+    trail.className="cursor-trail";
+
+
+
+    trail.style.left=
+    e.clientX+"px";
+
+
+
+    trail.style.top=
+    e.clientY+"px";
+
+
+
+    document.body.appendChild(trail);
+
+
+
+    setTimeout(()=>{
+
+
+        trail.remove();
+
+
+    },800);
+
+
+
+});
+
+
+
+
+
+const trailStyle =
+document.createElement("style");
+
+
+
+trailStyle.innerHTML=`
+
+.cursor-trail{
+
+
+position:fixed;
+
+
+width:8px;
+
+
+height:8px;
+
+
+border-radius:50%;
+
+
+background:
+
+rgba(100,220,255,.8);
+
+
+box-shadow:
+
+
+0 0 20px #00bfff;
+
+
+pointer-events:none;
+
+
+animation:
+
+trailFade .8s forwards;
+
+
+z-index:999;
+
+
+}
+
+
+
+@keyframes trailFade{
+
+
+from{
+
+
+transform:scale(1);
+
+
+opacity:1;
+
+
+}
+
+
+
+to{
+
+
+transform:scale(0);
+
+
+opacity:0;
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(trailStyle);
+
+
+
+
+
+// =================================
+// CLEAN STARTUP CHECK
+// =================================
+
+
+if(typeof configs !== "string"){
+
+
+    console.error(
+    "Config storage error"
+    );
+
+
+}
+
+
+
+if(!copyButton){
+
+
+    console.error(
+    "Copy button not found"
+    );
+
+
+}
+// =================================
+// ENERGY GRID EFFECT
+// =================================
+
+
+const energyGrid =
+document.createElement("div");
+
+
+energyGrid.className="energy-grid";
+
+
+document.body.appendChild(energyGrid);
+
+
+
+
+
+const gridStyle =
+document.createElement("style");
+
+
+gridStyle.innerHTML=`
+
+.energy-grid{
+
+
+position:fixed;
+
+
+inset:0;
+
+
+pointer-events:none;
+
+
+background:
+
+
+linear-gradient(
+
+90deg,
+
+transparent 49%,
+
+rgba(0,180,255,.025) 50%,
+
+transparent 51%
+
+),
+
+
+linear-gradient(
+
+0deg,
+
+transparent 49%,
+
+rgba(130,0,255,.025) 50%,
+
+transparent 51%
+
+);
+
+
+
+background-size:
+
+80px 80px;
+
+
+
+opacity:.25;
+
+
+animation:
+
+gridMove 20s linear infinite;
+
+
+z-index:5;
+
+
+}
+
+
+
+@keyframes gridMove{
+
+
+from{
+
+background-position:
+
+0 0;
+
+}
+
+
+to{
+
+background-position:
+
+80px 80px;
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(gridStyle);
+
+
+
+
+
+// =================================
+// EDGE LIGHT EFFECT
+// =================================
+
+
+const edgeLight =
+document.createElement("div");
+
+
+edgeLight.className="edge-light";
+
+
+document.body.appendChild(edgeLight);
+
+
+
+
+
+const edgeStyle =
+document.createElement("style");
+
+
+edgeStyle.innerHTML=`
+
+.edge-light{
+
+
+position:fixed;
+
+
+inset:-100px;
+
+
+pointer-events:none;
+
+
+background:
+
+
+radial-gradient(
+
+circle,
+
+transparent 50%,
+
+rgba(0,100,255,.12),
+
+transparent 80%
+
+);
+
+
+
+animation:
+
+edgePulse 8s infinite;
+
+
+z-index:10;
+
+
+}
+
+
+
+@keyframes edgePulse{
+
+
+0%,100%{
+
+
+opacity:.4;
+
+
+}
+
+
+50%{
+
+
+opacity:.9;
+
+
+}
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(edgeStyle);
+
+
+
+
+
+// =================================
+// DEPTH CAMERA EFFECT
+// =================================
+
+
+let cameraX=0;
+
+let cameraY=0;
+
+
+
+document.addEventListener("mousemove",(e)=>{
+
+
+    cameraX =
+    (e.clientX/window.innerWidth-.5);
+
+
+
+    cameraY =
+    (e.clientY/window.innerHeight-.5);
+
+
+
+    document.querySelector(".center")
+    .style.transform =
+
+    `translate(
+    calc(-50% + ${cameraX*8}px),
+    calc(-50% + ${cameraY*8}px)
+    )`;
+
+
+
+});
+// =================================
+// EFFECT MANAGER
+// =================================
+
+
+const effects = {
+
+    stars:true,
+
+    planets:true,
+
+    particles:true,
+
+    trails:true
+
+};
+
+
+
+
+
+function toggleEffect(name,state){
+
+
+    effects[name]=state;
+
+
+}
+
+
+
+
+
+// =================================
+// CONFIG CLEANING SYSTEM
+// =================================
+
+
+function cleanConfigs(text){
+
+
+    return text
+
+    .trim()
+
+    .replace(/\n{3,}/g,"\n\n");
+
+
+}
+
+
+
+
+// نسخه تمیز شده برای کپی
+
+
+let finalConfigs =
+cleanConfigs(configs);
+
+
+
+
+
+// جایگزینی سیستم کپی با نسخه تمیز
+
+
+copyButton.addEventListener("click",()=>{
+
+
+    navigator.clipboard.writeText(finalConfigs);
+
+
+
+});
+
+
+
+
+
+// =================================
+// SPACE TITLE EFFECT
+// =================================
+
+
+const titleGlow =
+document.createElement("style");
+
+
+titleGlow.innerHTML=`
+
+.copyButton::after{
+
+
+content:"";
+
+
+position:absolute;
+
+
+inset:0;
+
+
+border-radius:25px;
+
+
+border:
+
+1px solid rgba(255,255,255,.25);
+
+
+opacity:0;
+
+
+transition:.4s;
+
+
+}
+
+
+
+.copyButton:hover::after{
+
+
+opacity:1;
+
+
+box-shadow:
+
+0 0 30px rgba(0,200,255,.5);
+
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(titleGlow);
+
+
+
+
+
+// =================================
+// FINAL MEMORY CHECK
+// =================================
+
+
+window.addEventListener("load",()=>{
+
+
+    setTimeout(()=>{
+
+
+        console.log(
+        "Infinity Tunnel Space UI Loaded"
+        );
+
+
+    },1000);
+
+
+});
+// =================================
+// FINAL VISUAL POLISH
+// =================================
+
+
+// نور آرام روی متن دکمه
+
+const buttonTextStyle =
+document.createElement("style");
+
+
+buttonTextStyle.innerHTML=`
+
+.copyButton{
+
+text-shadow:
+
+0 0 12px rgba(255,255,255,.45);
+
+}
+
+
+.footer{
+
+text-shadow:
+
+0 0 10px rgba(0,180,255,.2);
+
+}
+
+
+`;
+
+
+
+document.head.appendChild(buttonTextStyle);
+
+
+
+
+
+// =================================
+// SAFE COPY FALLBACK
+// =================================
+
+
+async function copyConfigs(){
+
+
+    try{
+
+
+        await navigator.clipboard.writeText(
+        finalConfigs
+        );
+
+
+
+        return true;
+
+
+
+    }catch(error){
+
+
+        const area =
+        document.createElement("textarea");
+
+
+
+        area.value=finalConfigs;
+
+
+        document.body.appendChild(area);
+
+
+        area.select();
+
+
+        document.execCommand("copy");
+
+
+        area.remove();
+
+
+
+        return true;
+
+
+    }
+
+
+}
+
+
+
+
+
+// اتصال دکمه به سیستم امن کپی
+
+
+copyButton.onclick = async()=>{
+
+
+    const success =
+    await copyConfigs();
+
+
+
+    if(success){
+
+
+        copyButton.innerHTML =
+        "Copied Successfully ✓";
+
+
+
+        setTimeout(()=>{
+
+
+            copyButton.innerHTML =
+            "Click To Copy Configs";
+
+
+        },2500);
+
+
+    }
+
+
+};
+
+
+
+
+
+// =================================
+// FINAL RESIZE HANDLER
+// =================================
+
+
+function updateLayout(){
+
+
+    const width =
+    window.innerWidth;
+
+
+
+    if(width < 500){
+
+
+        document.body.classList.add(
+        "mobile-mode"
+        );
+
+
+    }else{
+
+
+        document.body.classList.remove(
+        "mobile-mode"
+        );
+
+
+    }
+
+
+}
+
+
+
+window.addEventListener(
+"resize",
+updateLayout
+);
+
+
+
+updateLayout();
+
+// =================================
+// FINAL READY STATE
+// =================================
+
+
+document.addEventListener("DOMContentLoaded",()=>{
+
+
+    document.body.classList.add("loaded");
+
+
+
+});
+
+
+// =================================
+// END OF JAVASCRIPT
+// =================================
+
+// FIX: KEEP SPACE VISIBLE
+
+document.body.style.background = "#000";
+
+const spaceFix = document.getElementById("space");
+
+if(spaceFix){
+    spaceFix.style.zIndex = "1";
+    spaceFix.style.position = "fixed";
+    spaceFix.style.inset = "0";
+}
+
+const centerFix = document.querySelector(".center");
+
+if(centerFix){
+    centerFix.style.zIndex = "10";
+}
+// =================================
+// FOOTER FIX
+// =================================
+
+
+const footer = document.createElement("div");
+
+footer.className = "footer";
+
+
+footer.innerHTML = `
+<span class="developer">
+Developer : @navid_underline
+</span>
+<br>
+<a href="https://t.me/infinity_tunnle" class="channel">
+For channel : @ɪɴꜰɪɴɪᴛʏ_ᴛᴜɴɴᴇʟ
+</a>
+`;
+
+
+
+document.body.appendChild(footer);
+
+
+
+const footerStyle = document.createElement("style");
+
+
+footerStyle.innerHTML = `
+
+.footer{
+
+position:fixed;
+
+bottom:20px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+text-align:center;
+
+font-size:14px;
+
+font-family:Arial,sans-serif;
+
+z-index:999;
+
+}
+
+
+
+.developer{
+
+background:linear-gradient(
+90deg,
+#00bfff,
+#8a2be2,
+#ff00ff
+);
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+font-weight:bold;
+
+}
+
+
+
+.channel{
+
+color:#229ED9;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+
+
+.channel:hover{
+
+text-shadow:
+
+0 0 15px #229ED9;
+
+}
+
+
+
+`;
+
+
+
+document.head.appendChild(footerStyle);
+// Disable cursor trail
+
+const removeTrailStyle = document.createElement("style");
+
+removeTrailStyle.innerHTML = `
+
+.cursor-trail{
+
+display:none !important;
+
+}
+
+`;
+
+document.head.appendChild(removeTrailStyle);
+// Remove unwanted floating circles
+
+const removeFloatingEffects = document.createElement("style");
+
+removeFloatingEffects.innerHTML = `
+
+.light-particle,
+.button-glow,
+.cursor-trail{
+
+display:none !important;
+
+}
+
+`;
+
+document.head.appendChild(removeFloatingEffects);
+// =================================
+// FINAL FIXES
+// =================================
+
+
+// REMOVE UNWANTED FLOATING CIRCLES
+
+const finalFixStyle = document.createElement("style");
+
+finalFixStyle.innerHTML = `
+
+.particle,
+.dust,
+.light-particle,
+.cursor-trail,
+.shooting-star{
+
+display:none !important;
+
+}
+
+
+.footer{
+
+position:fixed !important;
+
+bottom:20px !important;
+
+left:50% !important;
+
+transform:translateX(-50%) !important;
+
+z-index:9999 !important;
+
+text-align:center;
+
+}
+
+
+.developer{
+
+text-decoration:none !important;
+
+background:linear-gradient(
+90deg,
+#00bfff,
+#8a2be2,
+#ff00ff,
+#00bfff
+);
+
+background-size:300%;
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+animation:
+
+developerColor 5s linear infinite;
+
+font-weight:bold;
+
+}
+
+
+.channel{
+
+color:#229ED9 !important;
+
+text-decoration:none !important;
+
+font-weight:bold;
+
+}
+
+
+@keyframes developerColor{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:300%;
+
+}
+
+}
+
+`;
+
+document.head.appendChild(finalFixStyle);
+
+
+
+
+// CREATE FINAL FOOTER
+
+const oldFooter = document.querySelector(".footer");
+
+if(oldFooter){
+
+oldFooter.remove();
+
+}
+
+
+const finalFooter = document.createElement("div");
+
+finalFooter.className="footer";
+
+
+finalFooter.innerHTML = `
+
+<a href="https://t.me/navid_underline" class="developer">
+
+Developer : @navid_underline
+
+</a>
+
+<br>
+
+<a href="https://t.me/infinity_tunnle" class="channel">
+
+For channel : @ɪɴꜰɪɴɪᴛʏ_ᴛᴜɴɴᴇʟ
+
+</a>
+
+`;
+
+
+document.body.appendChild(finalFooter);
+// =================================
+// FIX SATURN RING POSITION
+// =================================
+
+
+const saturn =
+document.querySelector(".small-planet");
+
+
+if(saturn){
+
+    const ring =
+    saturn.querySelector(".ring");
+
+
+    if(ring){
+
+        ring.style.position="absolute";
+        ring.style.left="50%";
+        ring.style.top="50%";
+        ring.style.transform=
+        "translate(-50%,-50%) rotate(-25deg)";
+
+    }
+
+}
+// MOVE BLUE PLANET RING UP
+
+const rings =
+document.querySelectorAll(".ring");
+
+rings.forEach(ring=>{
+
+    ring.style.top="-10px";
+
+});
+// REMOVE MOVING WHITE PLANET EFFECT
+
+setInterval(()=>{
+
+    document.querySelectorAll("div").forEach(el=>{
+
+        const style = getComputedStyle(el);
+
+        const rect = el.getBoundingClientRect();
+
+        if(
+            rect.width > 40 &&
+            rect.width < 200 &&
+            rect.height > 40 &&
+            rect.height < 200 &&
+            style.borderRadius === "50%" &&
+            style.opacity < 1
+        ){
+
+            if(!el.classList.contains("planet") &&
+               !el.classList.contains("small-planet")){
+
+                el.style.display="none";
+
+            }
+
+        }
+
+    });
+
+},1000);
+// STOP FLOATING WHITE PARTICLES
+
+if(window.createLightParticle){
+
+    clearInterval(window.lightParticleInterval);
+
+}
+
+document.querySelectorAll(".light-particle").forEach(p=>{
+
+    p.remove();
+
+});
+// REMOVE ALL UNKNOWN MOVING ORBIT OBJECTS
+
+setInterval(() => {
+
+    document.querySelectorAll("div").forEach(el => {
+
+        let s = getComputedStyle(el);
+
+        let r = el.getBoundingClientRect();
+
+
+        // حذف دایره‌های بزرگ نیمه شفاف متحرک
+        if(
+            r.width > 50 &&
+            r.width < 250 &&
+            r.height > 50 &&
+            r.height < 250 &&
+            parseFloat(s.opacity) < 0.9 &&
+            s.position !== "fixed"
+        ){
+
+            if(
+                !el.classList.contains("planet") &&
+                !el.classList.contains("small-planet") &&
+                !el.classList.contains("center")
+            ){
+
+                el.remove();
+
+            }
+
+        }
+
+
+    });
+
+
+},1000);
+</script>
+
+
+</body>
+
+
+</html>
